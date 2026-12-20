@@ -1,0 +1,6 @@
+{
+  "name": "CODSEC",
+  "description": "أداة عربية متكاملة لفحص الأكواد البرمجية وكشف الثغرات الأمنية والأخطاء البرمجية محليًا داخل المتصفح مع تقارير مفصلة (الإصدار 0.1).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

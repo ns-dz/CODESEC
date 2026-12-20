@@ -1,0 +1,4 @@
+void alloc_buf() {
+    int *arr = new int[10];
+    delete arr;
+}

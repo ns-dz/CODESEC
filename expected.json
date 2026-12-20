@@ -1,0 +1,482 @@
+[
+  {
+    "file": "python/py_01_sqli.py",
+    "language": "python",
+    "cwe": "CWE-89",
+    "owasp": "A03:2021",
+    "expected": [
+      {
+        "line": 3,
+        "ruleId": "py/sql-injection"
+      }
+    ]
+  },
+  {
+    "file": "python/py_02_cmdi.py",
+    "language": "python",
+    "cwe": "CWE-78",
+    "owasp": "A03:2021",
+    "expected": [
+      {
+        "line": 4,
+        "ruleId": "py/command-injection-shell"
+      }
+    ]
+  },
+  {
+    "file": "python/py_03_eval.py",
+    "language": "python",
+    "cwe": "CWE-95",
+    "owasp": "A03:2021",
+    "expected": [
+      {
+        "line": 2,
+        "ruleId": "py/eval-exec"
+      }
+    ]
+  },
+  {
+    "file": "python/py_04_pickle.py",
+    "language": "python",
+    "cwe": "CWE-502",
+    "owasp": "A08:2021",
+    "expected": [
+      {
+        "line": 4,
+        "ruleId": "py/unsafe-deserialization"
+      }
+    ]
+  },
+  {
+    "file": "python/py_05_yaml.py",
+    "language": "python",
+    "cwe": "CWE-502",
+    "owasp": "A08:2021",
+    "expected": [
+      {
+        "line": 4,
+        "ruleId": "py/unsafe-deserialization"
+      }
+    ]
+  },
+  {
+    "file": "python/py_06_weak_hash.py",
+    "language": "python",
+    "cwe": "CWE-328",
+    "owasp": "A02:2021",
+    "expected": [
+      {
+        "line": 4,
+        "ruleId": "py/weak-hash"
+      }
+    ]
+  },
+  {
+    "file": "python/py_07_secret.py",
+    "language": "python",
+    "cwe": "CWE-798",
+    "owasp": "A07:2021",
+    "expected": [
+      {
+        "line": 1,
+        "ruleId": "py/hardcoded-secret"
+      }
+    ]
+  },
+  {
+    "file": "python/py_08_tls.py",
+    "language": "python",
+    "cwe": "CWE-295",
+    "owasp": "A07:2021",
+    "expected": [
+      {
+        "line": 4,
+        "ruleId": "py/requests-verify-false"
+      }
+    ]
+  },
+  {
+    "file": "python/py_09_flask_debug.py",
+    "language": "python",
+    "cwe": "CWE-489",
+    "owasp": "A05:2021",
+    "expected": [
+      {
+        "line": 2,
+        "ruleId": "py/flask-debug-true"
+      }
+    ]
+  },
+  {
+    "file": "python/py_10_mktemp.py",
+    "language": "python",
+    "cwe": "CWE-377",
+    "owasp": "A01:2021",
+    "expected": [
+      {
+        "line": 4,
+        "ruleId": "py/tempfile-mktemp"
+      }
+    ]
+  },
+  {
+    "file": "javascript/js_01_sqli.js",
+    "language": "javascript",
+    "cwe": "CWE-89",
+    "owasp": "A03:2021",
+    "expected": [
+      {
+        "line": 3,
+        "ruleId": "js/sql-nosql-injection"
+      }
+    ]
+  },
+  {
+    "file": "javascript/js_02_xss.js",
+    "language": "javascript",
+    "cwe": "CWE-79",
+    "owasp": "A03:2021",
+    "expected": [
+      {
+        "line": 2,
+        "ruleId": "js/dom-xss"
+      }
+    ]
+  },
+  {
+    "file": "javascript/js_03_react_xss.js",
+    "language": "javascript",
+    "cwe": "CWE-79",
+    "owasp": "A03:2021",
+    "expected": [
+      {
+        "line": 2,
+        "ruleId": "js/react-dangerous-html"
+      }
+    ]
+  },
+  {
+    "file": "javascript/js_04_cmdi.js",
+    "language": "javascript",
+    "cwe": "CWE-78",
+    "owasp": "A03:2021",
+    "expected": [
+      {
+        "line": 2,
+        "ruleId": "js/command-injection"
+      }
+    ]
+  },
+  {
+    "file": "javascript/js_05_eval.js",
+    "language": "javascript",
+    "cwe": "CWE-95",
+    "owasp": "A03:2021",
+    "expected": [
+      {
+        "line": 2,
+        "ruleId": "js/eval-exec"
+      }
+    ]
+  },
+  {
+    "file": "javascript/js_06_weak_hash.js",
+    "language": "javascript",
+    "cwe": "CWE-328",
+    "owasp": "A02:2021",
+    "expected": [
+      {
+        "line": 3,
+        "ruleId": "js/weak-hash"
+      }
+    ]
+  },
+  {
+    "file": "javascript/js_07_cors.js",
+    "language": "javascript",
+    "cwe": "CWE-942",
+    "owasp": "A05:2021",
+    "expected": [
+      {
+        "line": 2,
+        "ruleId": "js/cors-wildcard"
+      }
+    ]
+  },
+  {
+    "file": "javascript/js_08_tls.js",
+    "language": "javascript",
+    "cwe": "CWE-295",
+    "owasp": "A07:2021",
+    "expected": [
+      {
+        "line": 1,
+        "ruleId": "js/tls-reject-unauthorized"
+      }
+    ]
+  },
+  {
+    "file": "javascript/js_09_postmessage.js",
+    "language": "javascript",
+    "cwe": "CWE-345",
+    "owasp": "A01:2021",
+    "expected": [
+      {
+        "line": 2,
+        "ruleId": "js/postmessage-no-origin"
+      }
+    ]
+  },
+  {
+    "file": "javascript/js_10_secret.js",
+    "language": "javascript",
+    "cwe": "CWE-798",
+    "owasp": "A07:2021",
+    "expected": [
+      {
+        "line": 1,
+        "ruleId": "js/hardcoded-secret"
+      }
+    ]
+  },
+  {
+    "file": "c/c_01_gets.c",
+    "language": "c",
+    "cwe": "CWE-242",
+    "owasp": "A03:2021",
+    "expected": [
+      {
+        "line": 4,
+        "ruleId": "c/banned-gets"
+      }
+    ]
+  },
+  {
+    "file": "c/c_02_strcpy.c",
+    "language": "c",
+    "cwe": "CWE-120",
+    "owasp": "A03:2021",
+    "expected": [
+      {
+        "line": 4,
+        "ruleId": "c/buffer-overflow-strcpy"
+      }
+    ]
+  },
+  {
+    "file": "c/c_03_scanf.c",
+    "language": "c",
+    "cwe": "CWE-120",
+    "owasp": "A03:2021",
+    "expected": [
+      {
+        "line": 4,
+        "ruleId": "c/scanf-unbounded"
+      }
+    ]
+  },
+  {
+    "file": "c/c_04_fmt.c",
+    "language": "c",
+    "cwe": "CWE-134",
+    "owasp": "A03:2021",
+    "expected": [
+      {
+        "line": 3,
+        "ruleId": "c/format-string"
+      }
+    ]
+  },
+  {
+    "file": "c/c_05_system.c",
+    "language": "c",
+    "cwe": "CWE-78",
+    "owasp": "A03:2021",
+    "expected": [
+      {
+        "line": 3,
+        "ruleId": "c/system-popen"
+      }
+    ]
+  },
+  {
+    "file": "c/c_06_tmpnam.c",
+    "language": "c",
+    "cwe": "CWE-377",
+    "owasp": "A01:2021",
+    "expected": [
+      {
+        "line": 3,
+        "ruleId": "c/insecure-tmp"
+      }
+    ]
+  },
+  {
+    "file": "c/c_07_rand.c",
+    "language": "c",
+    "cwe": "CWE-338",
+    "owasp": "A02:2021",
+    "expected": [
+      {
+        "line": 3,
+        "ruleId": "c/weak-rand"
+      }
+    ]
+  },
+  {
+    "file": "c/c_08_double_free.c",
+    "language": "c",
+    "cwe": "CWE-415",
+    "owasp": "A06:2021",
+    "expected": [
+      {
+        "line": 4,
+        "ruleId": "c/double-free"
+      }
+    ]
+  },
+  {
+    "file": "c/c_09_uaf.c",
+    "language": "c",
+    "cwe": "CWE-416",
+    "owasp": "A06:2021",
+    "expected": [
+      {
+        "line": 4,
+        "ruleId": "c/use-after-free"
+      }
+    ]
+  },
+  {
+    "file": "c/c_10_fopen_leak.c",
+    "language": "c",
+    "cwe": "CWE-775",
+    "owasp": "A05:2021",
+    "expected": [
+      {
+        "line": 3,
+        "ruleId": "c/fopen-leak"
+      }
+    ]
+  },
+  {
+    "file": "cpp/cpp_01_new_delete.cpp",
+    "language": "cpp",
+    "cwe": "CWE-762",
+    "owasp": "A06:2021",
+    "expected": [
+      {
+        "line": 3,
+        "ruleId": "cpp/new-array-delete-mismatch"
+      }
+    ]
+  },
+  {
+    "file": "cpp/cpp_02_sql_concat.cpp",
+    "language": "cpp",
+    "cwe": "CWE-89",
+    "owasp": "A03:2021",
+    "expected": [
+      {
+        "line": 3,
+        "ruleId": "cpp/sql-concat"
+      }
+    ]
+  },
+  {
+    "file": "cpp/cpp_03_dtor_throw.cpp",
+    "language": "cpp",
+    "cwe": "CWE-755",
+    "owasp": "A05:2021",
+    "expected": [
+      {
+        "line": 4,
+        "ruleId": "cpp/destructor-throw"
+      }
+    ]
+  },
+  {
+    "file": "cpp/cpp_04_reinterpret.cpp",
+    "language": "cpp",
+    "cwe": "CWE-704",
+    "owasp": "A06:2021",
+    "expected": [
+      {
+        "line": 2,
+        "ruleId": "cpp/reinterpret-cast"
+      }
+    ]
+  },
+  {
+    "file": "cpp/cpp_05_double_free.cpp",
+    "language": "cpp",
+    "cwe": "CWE-415",
+    "owasp": "A06:2021",
+    "expected": [
+      {
+        "line": 4,
+        "ruleId": "c/double-free"
+      }
+    ]
+  },
+  {
+    "file": "cpp/cpp_06_strcpy.cpp",
+    "language": "cpp",
+    "cwe": "CWE-120",
+    "owasp": "A03:2021",
+    "expected": [
+      {
+        "line": 4,
+        "ruleId": "c/buffer-overflow-strcpy"
+      }
+    ]
+  },
+  {
+    "file": "cpp/cpp_07_fmt.cpp",
+    "language": "cpp",
+    "cwe": "CWE-134",
+    "owasp": "A03:2021",
+    "expected": [
+      {
+        "line": 3,
+        "ruleId": "c/format-string"
+      }
+    ]
+  },
+  {
+    "file": "cpp/cpp_08_system.cpp",
+    "language": "cpp",
+    "cwe": "CWE-78",
+    "owasp": "A03:2021",
+    "expected": [
+      {
+        "line": 3,
+        "ruleId": "c/system-popen"
+      }
+    ]
+  },
+  {
+    "file": "cpp/cpp_09_gets.cpp",
+    "language": "cpp",
+    "cwe": "CWE-242",
+    "owasp": "A03:2021",
+    "expected": [
+      {
+        "line": 4,
+        "ruleId": "c/banned-gets"
+      }
+    ]
+  },
+  {
+    "file": "cpp/cpp_10_raw_new.cpp",
+    "language": "cpp",
+    "cwe": "CWE-401",
+    "owasp": "A06:2021",
+    "expected": [
+      {
+        "line": 2,
+        "ruleId": "cpp/raw-new-raii"
+      }
+    ]
+  }
+]

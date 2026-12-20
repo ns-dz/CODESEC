@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-family: "Cairo", system-ui, -apple-system, sans-serif;
+    direction: rtl;
+  }
+
+  code,
+  pre,
+  .font-mono,
+  .cm-editor,
+  .cm-content {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Keep CodeMirror code strictly LTR inside RTL Arabic interface */
+.cm-editor {
+  direction: ltr;
+  text-align: left;
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+.cm-editor.cm-focused {
+  outline: none;
+}
+
+.cm-scroller {
+  overflow: auto;
+  font-family: "JetBrains Mono", ui-monospace, monospace !important;
+}
+
+.codsec-highlight-line {
+  background-color: rgba(249, 115, 22, 0.16) !important;
+}
+
+.dark .codsec-highlight-line {
+  background-color: rgba(249, 115, 22, 0.22) !important;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
